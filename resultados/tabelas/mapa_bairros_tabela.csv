@@ -1,0 +1,95 @@
+﻿OBJECTID,CBAIRRCODI,VBAIRROID,EBAIRRNOME,CRPAAACODI,CMICROCODI,TBAIRRULAT,CEMPRECODI,AUSUACMATR,EBAIRRNOMEOF,EBAIRRLINK,TBAIRRSULAT,DB2GSE.ST_Area(SHAPE),DB2GSE.SdeLength(SHAPE),k,Bairro,dias_com_registro,anos_ativos,meses_distintos,pct_chuva_forte,cluster,perfil
+1,752,,CURADO,5,3,2019-10-15 21:00:00,,,Curado,,,8255773.76002587,18101.17415572227,curado,Curado,2.0,2.0,2.0,1.0,2.0,"Recorrentes moderados, com chuva forte"
+2,396,,DOIS UNIDOS,2,3,2019-10-15 21:00:00,,,Dois Unidos,,,3118839.77492672,8101.114055733223,dois unidos,Dois Unidos,7.0,3.0,6.0,1.0,0.0,Recorrentes de alta frequência
+3,132,,AFLITOS,3,1,2019-10-15 21:00:00,,,Aflitos,,,307461.1691857,2417.227266940004,aflitos,Aflitos,1.0,1.0,1.0,1.0,3.0,"Pontuais, com chuva forte"
+4,906,,SANCHO,5,3,2019-10-15 21:00:00,,,Sancho,,,632459.24491348,3188.997249299787,sancho,,,,,,,
+5,736,,VARZEA,4,3,2019-10-15 21:00:00,,,Várzea,,,22391160.102448806,27311.24263623522,varzea,Varzea,17.0,2.0,8.0,0.5882352941176471,0.0,Recorrentes de alta frequência
+6,60,,COELHOS,1,3,2019-10-15 21:00:00,,,Coelhos,,,421320.592819065,3109.031324000732,coelhos,Coelhos,1.0,1.0,1.0,1.0,3.0,"Pontuais, com chuva forte"
+7,299,,PEIXINHOS,2,1,2019-10-15 21:00:00,,,Peixinhos,,,339009.818026385,2591.0805756478926,peixinhos,,,,,,,
+8,35,,SAO JOSE,1,2,2019-10-15 21:00:00,,,São José,,,2486430.13239897,9554.180832448255,sao jose,Sao Jose,11.0,2.0,6.0,0.5454545454545454,0.0,Recorrentes de alta frequência
+9,27,,SANTO ANTONIO,1,2,2019-10-15 21:00:00,,,Santo Antônio,,,838233.94349267,4167.990806209358,santo antonio,,,,,,,
+10,19,,RECIFE,1,1,2019-10-15 21:00:00,,,Recife,,,3140027.473604835,8623.981056171371,recife,Recife,1.0,1.0,1.0,1.0,3.0,"Pontuais, com chuva forte"
+11,302,,HIPODROMO,2,1,2019-10-15 21:00:00,,,Hipódromo,,,304716.25596562,2267.2013043016905,hipodromo,,,,,,,
+12,183,,ROSARINHO,2,1,2019-10-15 21:00:00,,,Rosarinho,,,255200.883092685,2607.905446607111,rosarinho,Rosarinho,1.0,1.0,1.0,1.0,3.0,"Pontuais, com chuva forte"
+13,310,,CAMPINA DO BARRETO,2,1,2019-10-15 21:00:00,,,Campina do Barreto,,,538722.730065915,3445.1200542235,campina do barreto,Campina do Barreto,12.0,3.0,8.0,0.75,0.0,Recorrentes de alta frequência
+14,442,,CASA FORTE,3,1,2019-10-15 21:00:00,,,Casa Forte,,,559328.03630724,3314.943984954473,casa forte,,,,,,,
+15,469,,PARNAMIRIM,3,1,2019-10-15 21:00:00,,,Parnamirim,,,613911.315280405,3497.2126719953485,parnamirim,,,,,,,
+16,418,,GUABIRABA,3,3,2019-10-15 21:00:00,,,Guabiraba,,,46063553.4257394,48207.67262361358,guabiraba,Guabiraba,3.0,1.0,2.0,0.6666666666666666,1.0,"Episódicos, sem chuva forte associada"
+17,43,,ILHA JOANA BEZERRA,1,3,2019-10-15 21:00:00,,,Ilha Joana Bezerra,,,1163965.633122025,5229.823608754552,ilha joana bezerra,Ilha Joana Bezerra,2.0,2.0,2.0,1.0,2.0,"Recorrentes moderados, com chuva forte"
+18,51,,CABANGA,1,2,2019-10-15 21:00:00,,,Cabanga,,,799187.23689393,4120.02165176266,cabanga,Cabanga,2.0,2.0,2.0,1.0,2.0,"Recorrentes moderados, com chuva forte"
+19,78,,ILHA DO LEITE,1,2,2019-10-15 21:00:00,,,Ilha do Leite,,,257456.290363575,2461.6340190116,ilha do leite,,,,,,,
+20,639,,PAU FERRO,3,3,2019-10-15 21:00:00,,,Pau Ferro,,,600775.35567082,4301.43261709557,pau ferro,,,,,,,
+21,795,,MANGUEIRA,5,1,2019-10-15 21:00:00,,,Mangueira,,,309291.757423065,2466.415024648015,mangueira,Mangueira,1.0,1.0,1.0,1.0,3.0,"Pontuais, com chuva forte"
+22,108,,SANTO AMARO,1,1,2019-10-15 21:00:00,,,Santo Amaro,,,3746343.79294445,7895.2710625149175,santo amaro,Santo Amaro,3.0,2.0,2.0,0.3333333333333333,1.0,"Episódicos, sem chuva forte associada"
+23,86,,BOA VISTA,1,2,2019-10-15 21:00:00,,,Boa Vista,,,1704616.571084525,9907.068835352322,boa vista,,,,,,,
+24,124,,ESPINHEIRO,3,1,2019-10-15 21:00:00,,,Espinheiro,,,760525.821792815,4202.281532453046,espinheiro,Espinheiro,2.0,2.0,2.0,1.0,2.0,"Recorrentes moderados, com chuva forte"
+25,140,,DERBY,3,1,2019-10-15 21:00:00,,,Derby,,,482619.14804546,3186.758553127342,derby,Derby,3.0,2.0,2.0,0.6666666666666666,2.0,"Recorrentes moderados, com chuva forte"
+26,450,,SANTANA,3,1,2019-10-15 21:00:00,,,Santana,,,469792.87698715,2858.590848821701,santana,,,,,,,
+27,94,,PAISSANDU,1,2,2019-10-15 21:00:00,,,Paissandu,,,371935.45640837,3601.5303080209806,paissandu,Paissandu,1.0,1.0,1.0,1.0,3.0,"Pontuais, com chuva forte"
+28,914,,TOTO,5,3,2019-10-15 21:00:00,,,Totó,,,139013.84514475,2256.5315970432725,toto,Toto,2.0,1.0,1.0,0.5,1.0,"Episódicos, sem chuva forte associada"
+29,167,,GRACAS,3,1,2019-10-15 21:00:00,,,Graças,,,1442259.776322265,6292.75779310616,gracas,,,,,,,
+30,655,,TORRE,4,1,2019-10-15 21:00:00,,,Torre,,,1189278.608205755,4693.077061171221,torre,Torre,3.0,2.0,2.0,1.0,2.0,"Recorrentes moderados, com chuva forte"
+31,329,,ARRUDA,2,1,2019-10-15 21:00:00,,,Arruda,,,1003686.86451644,5586.529237689886,arruda,Arruda,3.0,2.0,2.0,0.6666666666666666,2.0,"Recorrentes moderados, com chuva forte"
+32,710,,ENGENHO DO MEIO,4,2,2019-10-15 21:00:00,,,Engenho do Meio,,,867089.719356785,4582.536501392836,engenho do meio,Engenho do Meio,1.0,1.0,1.0,1.0,3.0,"Pontuais, com chuva forte"
+33,353,,CAJUEIRO,2,2,2019-10-15 21:00:00,,,Cajueiro,,,572914.058018895,3106.7960687735836,cajueiro,Cajueiro,3.0,2.0,2.0,1.0,2.0,"Recorrentes moderados, com chuva forte"
+34,671,,ZUMBI,4,1,2019-10-15 21:00:00,,,Zumbi,,,405604.497879165,2933.5696575701395,zumbi,,,,,,,
+35,191,,TAMARINEIRA,3,1,2019-10-15 21:00:00,,,Tamarineira,,,1012834.61457523,4794.759785525495,tamarineira,Tamarineira,3.0,1.0,2.0,0.3333333333333333,1.0,"Episódicos, sem chuva forte associada"
+36,809,,BONGI,5,1,2019-10-15 21:00:00,,,Bongi,,,602876.986584385,4192.634286625354,bongi,,,,,,,
+37,728,,CIDADE UNIVERSITARIA,4,3,2019-10-15 21:00:00,,,Cidade Universitária,,,1598721.77433308,6425.019380752305,cidade universitaria,,,,,,,
+38,272,,TORREAO,2,1,2019-10-15 21:00:00,,,Torreão,,,195971.50708518,2357.7663667011147,torreao,Torreao,1.0,1.0,1.0,1.0,3.0,"Pontuais, com chuva forte"
+39,159,,JAQUEIRA,3,1,2019-10-15 21:00:00,,,Jaqueira,,,244527.75000379,3497.4588912474655,jaqueira,,,,,,,
+40,841,,CACOTE,5,2,2019-10-15 21:00:00,,,Caçote,,,462276.11913568,3040.386503631591,cacote,,,,,,,
+41,213,,IPSEP,6,1,2019-10-15 21:00:00,,,Ipsep,,,1769757.42279004,5704.359927001001,ipsep,Ipsep,10.0,3.0,9.0,0.6,0.0,Recorrentes de alta frequência
+42,361,,PORTO DA MADEIRA,2,2,2019-10-15 21:00:00,,,Porto da Madeira,,,478129.789261235,2954.554005031329,porto da madeira,,,,,,,
+44,221,,JORDAO,6,2,2019-10-15 21:00:00,,,Jordão,,,1562008.982412805,8845.912965505135,jordao,Jordao,1.0,1.0,1.0,1.0,3.0,"Pontuais, com chuva forte"
+45,663,,PRADO,4,1,2019-10-15 21:00:00,,,Prado,,,1281510.288037225,5612.463773910131,prado,,,,,,,
+46,590,,DOIS IRMAOS,3,1,2019-10-15 21:00:00,,,Dois Irmãos,,,5636068.160258075,11526.564528324629,dois irmaos,Dois Irmaos,1.0,1.0,1.0,0.0,1.0,"Episódicos, sem chuva forte associada"
+47,647,,MADALENA,4,1,2019-10-15 21:00:00,,,Madalena,,,1803674.561898415,6123.15037376334,madalena,Madalena,2.0,1.0,1.0,0.5,1.0,"Episódicos, sem chuva forte associada"
+48,116,,SOLEDADE,1,2,2019-10-15 21:00:00,,,Soledade,,,322415.93021224,3258.104305543332,soledade,,,,,,,
+49,701,,TORROES,4,2,2019-10-15 21:00:00,,,Torrões,,,1651615.69540279,6288.77152684834,torroes,Torroes,13.0,3.0,7.0,0.6153846153846154,0.0,Recorrentes de alta frequência
+50,698,,IPUTINGA,4,1,2019-10-15 21:00:00,,,Iputinga,,,4361473.95683102,9638.26744226109,iputinga,Iputinga,4.0,3.0,3.0,0.75,2.0,"Recorrentes moderados, com chuva forte"
+51,817,,SAN MARTIN,5,1,2019-10-15 21:00:00,,,San Martin,,,2003059.75672771,6887.404755895955,san martin,San Martin,5.0,3.0,3.0,0.6,2.0,"Recorrentes moderados, com chuva forte"
+52,400,,PASSARINHO,3,3,2019-10-15 21:00:00,,,Passarinho,,,3926297.83340077,12779.802609752356,passarinho,Passarinho,1.0,1.0,1.0,0.0,1.0,"Episódicos, sem chuva forte associada"
+53,868,,JARDIM SAO PAULO,5,3,2019-10-15 21:00:00,,,Jardim São Paulo,,,2581150.1469354,6724.188612548795,jardim sao paulo,Jardim Sao Paulo,7.0,4.0,5.0,0.42857142857142855,0.0,Recorrentes de alta frequência
+54,850,,AREIAS,5,2,2019-10-15 21:00:00,,,Areias,,,2416967.99657361,9307.803288467694,areias,Areias,21.0,3.0,12.0,0.5714285714285714,0.0,Recorrentes de alta frequência
+55,892,,TEJIPIO,5,3,2019-10-15 21:00:00,,,Tejipió,,,984454.326467065,6256.320654954689,tejipio,Tejipio,1.0,1.0,1.0,1.0,3.0,"Pontuais, com chuva forte"
+56,680,,CORDEIRO,4,1,2019-10-15 21:00:00,,,Cordeiro,,,3394440.887071415,9032.403997537987,cordeiro,Cordeiro,5.0,2.0,3.0,0.8,2.0,"Recorrentes moderados, com chuva forte"
+57,876,,BARRO,5,3,2019-10-15 21:00:00,,,Barro,,,4416325.19003135,12051.74511260124,barro,Barro,1.0,1.0,1.0,1.0,3.0,"Pontuais, com chuva forte"
+58,833,,ESTANCIA,5,2,2019-10-15 21:00:00,,,Estância,,,797748.63231991,5122.721957764667,estancia,Estancia,8.0,2.0,5.0,0.625,0.0,Recorrentes de alta frequência
+59,345,,FUNDAO,2,2,2019-10-15 21:00:00,,,Fundão,,,624510.86195945,3858.0790653358536,fundao,,,,,,,
+60,922,,COQUEIRAL,5,3,2019-10-15 21:00:00,,,Coqueiral,,,538551.27268897,4645.717058488368,coqueiral,Coqueiral,6.0,2.0,3.0,0.8333333333333334,2.0,"Recorrentes moderados, com chuva forte"
+61,477,,POCO,3,1,2019-10-15 21:00:00,,,Poço,,,785614.715561055,4308.569415438751,poco,,,,,,,
+62,744,,CAXANGA,4,3,2019-10-15 21:00:00,,,Caxangá,,,2463708.84853237,7640.568632591724,caxanga,Caxanga,17.0,4.0,9.0,0.7058823529411765,0.0,Recorrentes de alta frequência
+63,604,,SITIO DOS PINTOS,3,1,2019-10-15 21:00:00,,,Sítio dos Pintos - São Brás,,,2077885.84978362,6109.256319472336,sitio dos pintos sao bras,,,,,,,
+64,370,,BEBERIBE,2,3,2019-10-15 21:00:00,,,Beberibe,,,489843.27418517,3117.823113244167,beberibe,Beberibe,6.0,2.0,3.0,1.0,2.0,"Recorrentes moderados, com chuva forte"
+65,426,,BOMBA DO HEMETERIO,2,2,2019-10-15 21:00:00,,,Bomba do Hemetério,,,434135.755183575,4105.223783054315,bomba do hemeterio,Bomba do Hemeterio,1.0,1.0,1.0,0.0,1.0,"Episódicos, sem chuva forte associada"
+66,515,,MANGABEIRA,3,2,2019-10-15 21:00:00,,,Mangabeira,,,286037.92162094,2784.345614302818,mangabeira,,,,,,,
+67,434,,CASA AMARELA,3,1,2019-10-15 21:00:00,,,Casa Amarela,,,1885016.413878525,6884.602347478038,casa amarela,,,,,,,
+68,388,,LINHA DO TIRO,2,3,2019-10-15 21:00:00,,,Linha do Tiro,,,820199.82513475,5142.06133722686,linha do tiro,Linha do Tiro,3.0,3.0,3.0,0.6666666666666666,2.0,"Recorrentes moderados, com chuva forte"
+69,175,,ENCRUZILHADA,2,1,2019-10-15 21:00:00,,,Encruzilhada,,,1016091.89307904,5298.241502680787,encruzilhada,Encruzilhada,9.0,2.0,5.0,0.5555555555555556,0.0,Recorrentes de alta frequência
+70,256,,BRASILIA TEIMOSA,6,1,2019-10-15 21:00:00,,,Brasília Teimosa,,,1466766.007710315,6789.25557206337,brasilia teimosa,,,,,,,
+71,248,,PINA,6,1,2019-10-15 21:00:00,,,Pina,,,6632740.72235728,11878.011526274382,pina,Pina,8.0,3.0,4.0,0.75,0.0,Recorrentes de alta frequência
+72,612,,BREJO DA GUABIRABA,3,3,2019-10-15 21:00:00,,,Brejo da Guabiraba,,,724219.15569968,3746.1479651450345,brejo da guabiraba,,,,,,,
+73,760,,ILHA DO RETIRO,4,1,2019-10-15 21:00:00,,,Ilha do Retiro,,,528214.2164428,3240.993776373402,ilha do retiro,Ilha do Retiro,2.0,1.0,1.0,0.5,1.0,"Episódicos, sem chuva forte associada"
+74,787,,MUSTARDINHA,5,1,2019-10-15 21:00:00,,,Mustardinha,,,631400.91469174,3625.812941287322,mustardinha,Mustardinha,2.0,1.0,1.0,0.5,1.0,"Episódicos, sem chuva forte associada"
+75,230,,IBURA,6,2,2019-10-15 21:00:00,,,Ibura,,,10187462.79430559,16866.95611216562,ibura,Ibura,10.0,4.0,5.0,0.5,0.0,Recorrentes de alta frequência
+76,540,,ALTO JOSE BONIFACIO,3,2,2019-10-15 21:00:00,,,Alto José Bonifácio,,,569370.9513256,4012.9078151970302,alto jose bonifacio,,,,,,,
+77,493,,ALTO DO MANDU,3,1,2019-10-15 21:00:00,,,Alto do Mandu,,,251727.536482295,2591.6197325349535,alto do mandu,,,,,,,
+78,531,,MORRO DA CONCEICAO,3,2,2019-10-15 21:00:00,,,Morro da Conceição,,,380832.64027189,2740.7973952535244,morro da conceicao,,,,,,,
+79,523,,ALTO JOSE DO PINHO,3,2,2019-10-15 21:00:00,,,Alto José do Pinho,,,421711.49046241,3040.5809264675795,alto jose do pinho,,,,,,,
+80,558,,VASCO DA GAMA,3,2,2019-10-15 21:00:00,,,Vasco da Gama,,,1606592.180001005,6281.439554873485,vasco da gama,,,,,,,
+81,205,,BOA VIAGEM,6,1,2019-10-15 21:00:00,,,Boa Viagem,,,8338924.611328155,17476.07598969145,boa viagem,Boa Viagem,3.0,2.0,2.0,1.0,2.0,"Recorrentes moderados, com chuva forte"
+82,949,,ALTO SANTA TEREZINHA,2,2,2019-10-15 21:00:00,,,Alto Santa Terezinha,,,306248.485344425,3181.700066800996,alto santa terezinha,,,,,,,
+83,582,,MACAXEIRA,3,3,2019-10-15 21:00:00,,,Macaxeira,,,1247387.695500985,6473.317345966377,macaxeira,Macaxeira,1.0,1.0,1.0,1.0,3.0,"Pontuais, com chuva forte"
+84,574,,BREJO DE BEBERIBE,3,3,2019-10-15 21:00:00,,,Brejo de Beberibe,,,643495.92424676,7496.607570371378,brejo de beberibe,Brejo de Beberibe,3.0,1.0,3.0,0.6666666666666666,1.0,"Episódicos, sem chuva forte associada"
+85,566,,NOVA DESCOBERTA,3,3,2019-10-15 21:00:00,,,Nova Descoberta,,,1825477.45097598,8713.560345510225,nova descoberta,Nova Descoberta,1.0,1.0,1.0,1.0,3.0,"Pontuais, com chuva forte"
+86,485,,MONTEIRO,3,1,2019-10-15 21:00:00,,,Monteiro,,,543198.30035405,4205.269600572434,monteiro,Monteiro,1.0,1.0,1.0,1.0,3.0,"Pontuais, com chuva forte"
+87,280,,CAMPO GRANDE,2,1,2019-10-15 21:00:00,,,Campo Grande,,,2210588.664751515,7642.022895339573,campo grande,Campo Grande,1.0,1.0,1.0,1.0,3.0,"Pontuais, com chuva forte"
+88,337,,AGUA FRIA,2,2,2019-10-15 21:00:00,,,Água Fria,,,1928914.663643755,8697.011287799969,agua fria,Agua Fria,1.0,1.0,1.0,1.0,3.0,"Pontuais, com chuva forte"
+89,264,,IMBIRIBEIRA,6,1,2019-10-15 21:00:00,,,Imbiribeira,,,6662202.513098905,14987.165193305456,imbiribeira,Imbiribeira,20.0,3.0,11.0,0.6,0.0,Recorrentes de alta frequência
+90,825,,JIQUIA,5,2,2019-10-15 21:00:00,,,Jiquiá,,,1705696.39869943,8089.164344719637,jiquia,Jiquia,2.0,1.0,2.0,1.0,3.0,"Pontuais, com chuva forte"
+91,779,,AFOGADOS,5,1,2019-10-15 21:00:00,,,Afogados,,,3385466.3888159,9819.407396373366,afogados,Afogados,8.0,3.0,7.0,0.75,0.0,Recorrentes de alta frequência
+92,507,,APIPUCOS,3,1,2019-10-15 21:00:00,,,Apipucos,,,1265252.129931675,7287.550605313122,apipucos,Apipucos,2.0,1.0,2.0,1.0,3.0,"Pontuais, com chuva forte"
+93,620,,CORREGO DO JENIPAPO,3,3,2019-10-15 21:00:00,,,Córrego do Jenipapo,,,570281.992277975,4232.37333712818,corrego do jenipapo,Corrego do Jenipapo,1.0,1.0,1.0,1.0,3.0,"Pontuais, com chuva forte"
+94,930,,PONTO DE PARADA,2,1,2019-10-15 21:00:00,,,Ponto de Parada,,,185225.997564175,1876.0695880180135,ponto de parada,,,,,,,
+95,884,,COHAB,6,3,,,,Cohab - Ibura de Cima,,,4354247.490896845,11368.84474638901,cohab ibura de cima,,,,,,,

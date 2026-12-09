@@ -1,0 +1,64 @@
+﻿Bairro,dias_com_registro,anos_ativos,meses_distintos,pct_chuva_forte,cluster,perfil
+Aflitos,1.0,1.0,1.0,1.0,3,"Pontuais, com chuva forte"
+Afogados,8.0,3.0,7.0,0.75,0,Recorrentes de alta frequência
+Agua Fria,1.0,1.0,1.0,1.0,3,"Pontuais, com chuva forte"
+Apipucos,2.0,1.0,2.0,1.0,3,"Pontuais, com chuva forte"
+Areias,21.0,3.0,12.0,0.5714285714285714,0,Recorrentes de alta frequência
+Arruda,3.0,2.0,2.0,0.6666666666666666,2,"Recorrentes moderados, com chuva forte"
+Barro,1.0,1.0,1.0,1.0,3,"Pontuais, com chuva forte"
+Beberibe,6.0,2.0,3.0,1.0,2,"Recorrentes moderados, com chuva forte"
+Boa Viagem,3.0,2.0,2.0,1.0,2,"Recorrentes moderados, com chuva forte"
+Bomba do Hemeterio,1.0,1.0,1.0,0.0,1,"Episódicos, sem chuva forte associada"
+Brejo de Beberibe,3.0,1.0,3.0,0.6666666666666666,1,"Episódicos, sem chuva forte associada"
+Cabanga,2.0,2.0,2.0,1.0,2,"Recorrentes moderados, com chuva forte"
+Cajueiro,3.0,2.0,2.0,1.0,2,"Recorrentes moderados, com chuva forte"
+Campina do Barreto,12.0,3.0,8.0,0.75,0,Recorrentes de alta frequência
+Campo Grande,1.0,1.0,1.0,1.0,3,"Pontuais, com chuva forte"
+Caxanga,17.0,4.0,9.0,0.7058823529411765,0,Recorrentes de alta frequência
+Coelhos,1.0,1.0,1.0,1.0,3,"Pontuais, com chuva forte"
+Coqueiral,6.0,2.0,3.0,0.8333333333333334,2,"Recorrentes moderados, com chuva forte"
+Cordeiro,5.0,2.0,3.0,0.8,2,"Recorrentes moderados, com chuva forte"
+Corrego do Jenipapo,1.0,1.0,1.0,1.0,3,"Pontuais, com chuva forte"
+Curado,2.0,2.0,2.0,1.0,2,"Recorrentes moderados, com chuva forte"
+Derby,3.0,2.0,2.0,0.6666666666666666,2,"Recorrentes moderados, com chuva forte"
+Dois Irmaos,1.0,1.0,1.0,0.0,1,"Episódicos, sem chuva forte associada"
+Dois Unidos,7.0,3.0,6.0,1.0,0,Recorrentes de alta frequência
+Encruzilhada,9.0,2.0,5.0,0.5555555555555556,0,Recorrentes de alta frequência
+Engenho do Meio,1.0,1.0,1.0,1.0,3,"Pontuais, com chuva forte"
+Espinheiro,2.0,2.0,2.0,1.0,2,"Recorrentes moderados, com chuva forte"
+Estancia,8.0,2.0,5.0,0.625,0,Recorrentes de alta frequência
+Guabiraba,3.0,1.0,2.0,0.6666666666666666,1,"Episódicos, sem chuva forte associada"
+Ibura,10.0,4.0,5.0,0.5,0,Recorrentes de alta frequência
+Ilha Joana Bezerra,2.0,2.0,2.0,1.0,2,"Recorrentes moderados, com chuva forte"
+Ilha do Retiro,2.0,1.0,1.0,0.5,1,"Episódicos, sem chuva forte associada"
+Imbiribeira,20.0,3.0,11.0,0.6,0,Recorrentes de alta frequência
+Ipsep,10.0,3.0,9.0,0.6,0,Recorrentes de alta frequência
+Iputinga,4.0,3.0,3.0,0.75,2,"Recorrentes moderados, com chuva forte"
+Iraque,1.0,1.0,1.0,1.0,3,"Pontuais, com chuva forte"
+Jardim Sao Paulo,7.0,4.0,5.0,0.42857142857142855,0,Recorrentes de alta frequência
+Jiquia,2.0,1.0,2.0,1.0,3,"Pontuais, com chuva forte"
+Jordao,1.0,1.0,1.0,1.0,3,"Pontuais, com chuva forte"
+Linha do Tiro,3.0,3.0,3.0,0.6666666666666666,2,"Recorrentes moderados, com chuva forte"
+Macaxeira,1.0,1.0,1.0,1.0,3,"Pontuais, com chuva forte"
+Madalena,2.0,1.0,1.0,0.5,1,"Episódicos, sem chuva forte associada"
+Mangueira,1.0,1.0,1.0,1.0,3,"Pontuais, com chuva forte"
+Monteiro,1.0,1.0,1.0,1.0,3,"Pontuais, com chuva forte"
+Mustardinha,2.0,1.0,1.0,0.5,1,"Episódicos, sem chuva forte associada"
+Nova Descoberta,1.0,1.0,1.0,1.0,3,"Pontuais, com chuva forte"
+Paissandu,1.0,1.0,1.0,1.0,3,"Pontuais, com chuva forte"
+Passarinho,1.0,1.0,1.0,0.0,1,"Episódicos, sem chuva forte associada"
+Pina,8.0,3.0,4.0,0.75,0,Recorrentes de alta frequência
+Poco da Panela,1.0,1.0,1.0,1.0,3,"Pontuais, com chuva forte"
+Recife,1.0,1.0,1.0,1.0,3,"Pontuais, com chuva forte"
+Rosarinho,1.0,1.0,1.0,1.0,3,"Pontuais, com chuva forte"
+San Martin,5.0,3.0,3.0,0.6,2,"Recorrentes moderados, com chuva forte"
+Santo Amaro,3.0,2.0,2.0,0.3333333333333333,1,"Episódicos, sem chuva forte associada"
+Sao Jose,11.0,2.0,6.0,0.5454545454545454,0,Recorrentes de alta frequência
+Tamarineira,3.0,1.0,2.0,0.3333333333333333,1,"Episódicos, sem chuva forte associada"
+Tejipio,1.0,1.0,1.0,1.0,3,"Pontuais, com chuva forte"
+Torre,3.0,2.0,2.0,1.0,2,"Recorrentes moderados, com chuva forte"
+Torreao,1.0,1.0,1.0,1.0,3,"Pontuais, com chuva forte"
+Torroes,13.0,3.0,7.0,0.6153846153846154,0,Recorrentes de alta frequência
+Toto,2.0,1.0,1.0,0.5,1,"Episódicos, sem chuva forte associada"
+Ur 05,1.0,1.0,1.0,1.0,3,"Pontuais, com chuva forte"
+Varzea,17.0,2.0,8.0,0.5882352941176471,0,Recorrentes de alta frequência

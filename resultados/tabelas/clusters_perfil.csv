@@ -1,0 +1,5 @@
+﻿cluster,nome,bairros,dias_registro_medio,anos_ativos,meses_distintos,pct_chuva_forte
+0,Recorrentes de alta frequência,15,11.87,2.93,7.13,0.64
+1,"Episódicos, sem chuva forte associada",11,2.09,1.09,1.45,0.36
+2,"Recorrentes moderados, com chuva forte",15,3.47,2.2,2.4,0.87
+3,"Pontuais, com chuva forte",22,1.09,1.0,1.09,1.0
