@@ -58,7 +58,7 @@ Os **dados brutos não são versionados** (arquivos de 11 a 15 MB cada, de fonte
 ### Local
 
 ```bash
-git clone https://github.com/Breninf/-Cidade_Resiliente.git
+git clone https://github.com/Breninf/Cidade_Resiliente.git
 cd -Cidade_Resiliente
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
