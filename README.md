@@ -230,4 +230,4 @@ Os **dados** pertencem às suas fontes originais e não são redistribuídos aqu
 
 ## 10. Como citar
 
-> REZ, A. G. dos; LORENZO, B. F. L.; ANDRADE, N. G. de; NASCIMENTO, M. P. L. do; LEMOS, S. A. de; SILVA, V. H. da. **Cidade Resiliente: análise exploratória de registros de atendimento relacionados a alagamentos no Recife (2020–2024)**. Olinda: Uninassau, 2026. Disponível em: https://github.com/Breninf/-Cidade_Resiliente. Acesso em: _(data)_.
+> REZ, A. G. dos; LORENZO, B. F. L.; ANDRADE, N. G. de; NASCIMENTO, M. P. L. do; LEMOS, S. A. de; SILVA, V. H. da. **Cidade Resiliente: análise exploratória de registros de atendimento relacionados a alagamentos no Recife (2020–2024)**. Olinda: Uninassau, 2026. Disponível em: https://github.com/Breninf/cidade_resiliente. Acesso em: _(data)_.
