@@ -1,0 +1,25 @@
+# Dados brutos: não versionados (ver README, seção 4)
+dados/
+atendimentos-*.csv
+*atendimentos-20*.csv
+INMET_*.CSV
+INMET_*.csv
+Monitoramento_Pluviom*.html
+Monitoramento_Pluviom*_files/
+*.zip
+
+# Notebooks e Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editores, sistema e temporários
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+*.log
+~$*
